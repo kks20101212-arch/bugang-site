@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kks20101212-arch.github.io/bugang-site/sitemap.xml
