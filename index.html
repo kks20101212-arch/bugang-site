@@ -612,11 +612,11 @@ dialog.modal::backdrop{background:rgba(12,22,38,.58);backdrop-filter:blur(3px)}
         <div>
           <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>단지별 비교</p>
           <h2 id="market-title">우정동·인근 분양권 비교</h2>
-          <p class="section-desc">국토교통부 실거래가 공개시스템에서 조회한 중구 우정동 계약분(2026-12-02 ~ 2027-01-01) 43건에 인근 학산동의 번영로 롯데캐슬 센트럴스카이 분양권 1건을 더한 총 44건(분양권 6 · 매매 20 · 전세 11 · 월세 7)을 단지별로 묶어 한눈에 비교했습니다. 분양권·매매·전세·월세 탭으로 바로 바꿔 볼 수 있어요.</p>
+          <p class="section-desc">국토교통부 실거래가 공개시스템에서 조회한 중구 우정동 계약분(2026-12-03 ~ 2027-01-02) 43건에 인근 학산동의 번영로 롯데캐슬 센트럴스카이 분양권 1건을 더한 총 44건(분양권 6 · 매매 20 · 전세 11 · 월세 7)을 단지별로 묶어 한눈에 비교했습니다. 분양권·매매·전세·월세 탭으로 바로 바꿔 볼 수 있어요.</p>
         </div>
         <div class="market-meta">
-          <span class="meta-chip">조회 2027-01-01 06:20</span>
-          <span class="meta-chip">계약일 2026-12-02 ~ 2027-01-01</span>
+          <span class="meta-chip">조회 2027-01-02 06:17</span>
+          <span class="meta-chip">계약일 2026-12-03 ~ 2027-01-02</span>
           <a class="btn btn-small btn-outline is-soon" href="#" data-config-link="allListingsUrl" data-coming-soon="전체 매물 페이지">전체 매물 보기 <svg class="icon" aria-hidden="true"><use href="#i-ext"/></svg></a>
         </div>
       </div>
@@ -638,7 +638,7 @@ dialog.modal::backdrop{background:rgba(12,22,38,.58);backdrop-filter:blur(3px)}
         <p class="market-summary" id="market-summary" aria-live="polite"></p>
         <div class="complex-grid" id="market-panel" role="tabpanel" aria-labelledby="tab-presale" tabindex="0"></div>
         <div class="market-foot">
-          <p class="source">출처: 국토교통부 실거래가 공개시스템 (2027-01-01 06:20 조회, 계약일 2026-12-02~01-01 기준, 신고 변동·해제 가능)</p>
+          <p class="source">출처: 국토교통부 실거래가 공개시스템 (2027-01-02 06:17 조회, 계약일 2026-12-03~01-02 기준, 신고 변동·해제 가능)</p>
           <p class="source-sub">· 중구 우정동 계약분 + 인근 학산동(번영로 롯데캐슬 센트럴스카이 분양권 1건) · 금액은 만원 단위 표기(예: 7억 4,160만원) · 전월세 원본 동일 내역 중복 1행은 1건으로 정리 · 실거래가는 신고 내용에 따라 달라지거나 해제될 수 있습니다.</p>
         </div>
       </div>
@@ -915,7 +915,7 @@ dialog.modal::backdrop{background:rgba(12,22,38,.58);backdrop-filter:blur(3px)}
     </dl>
     <div class="footer-bottom">
       <span>© 2026 부강부동산. All rights reserved.</span>
-      <span>실거래가 출처: 국토교통부 실거래가 공개시스템 (2027-01-01 06:20 조회)</span>
+      <span>실거래가 출처: 국토교통부 실거래가 공개시스템 (2027-01-02 06:17 조회)</span>
     </div>
   </div>
 </footer>
@@ -989,13 +989,13 @@ const CONFIG = {
   formEndpoint: ''
 };
 
-/* 우정동·인근(학산동) 실거래 데이터 — 국토교통부 실거래가 공개시스템 2027-01-01 06:20 조회
-   계약일 2026-12-02 ~ 2027-01-01 · 울산광역시 중구 우정동 계약분 + 인근 학산동(번영로 롯데캐슬 센트럴스카이 분양권 1건) · 전월세 원본 중복 1행 정리
+/* 우정동·인근(학산동) 실거래 데이터 — 국토교통부 실거래가 공개시스템 2027-01-02 06:17 조회
+   계약일 2026-12-03 ~ 2027-01-02 · 울산광역시 중구 우정동 계약분 + 인근 학산동(번영로 롯데캐슬 센트럴스카이 분양권 1건) · 전월세 원본 중복 1행 정리
    k: 구분(분양권/매매/전세/월세), n: 단지명, dong: 법정동(우정동 거래는 생략, 인근 학산동만 표기), a: 전용면적(㎡), f: 층, d: 계약일,
    p: 금액(만원, 월세는 보증금), m: 월세(만원), t: 거래유형, c: 계약구분(신규/갱신) */
 const MARKET_DATA = {
-  asOf: '2027-01-01 06:20',
-  period: '2026-12-02 ~ 2027-01-01',
+  asOf: '2027-01-02 06:17',
+  period: '2026-12-03 ~ 2027-01-02',
   region: '울산광역시 중구 우정동·학산동',
   rows: [
   {
